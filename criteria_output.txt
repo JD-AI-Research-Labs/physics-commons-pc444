@@ -1,0 +1,12 @@
+thermal-window weight 0.25: sharp integral rate / theta <= 2.414213562
+thermal-window weight 0.50: sharp integral rate / theta <= 1.000000000
+thermal-window weight 0.75: sharp integral rate / theta <= 0.414213562
+physical Drude width/theta    1, thermal midpoint rate/theta 0.81480638
+physical Drude width/theta   10, thermal midpoint rate/theta 2.74465162
+physical Drude width/theta  100, thermal midpoint rate/theta 3.13543956
+physical Drude width/theta 1000, thermal midpoint rate/theta 3.14153065
+clean-channel weight 0.100: excess inferred rate / actual inelastic width 9.9991
+clean-channel weight 0.010: excess inferred rate / actual inelastic width 99.9901
+clean-channel weight 0.001: excess inferred rate / actual inelastic width 999.8999
+graphene coefficient check: 4 ln(2)/3.646 = 0.760447
+All bounds, extremizers and 1200 random relaxation spectra passed.
